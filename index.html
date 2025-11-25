@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {margin: 0px;padding: 0px;}
+        html,body{width: calc(100%-200);}
+
+        body {
+            display: flex;
+            flex-direction: column;
+
+            padding-left: 100px;
+            padding-right: 100px;
+            padding-top: 50px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+        }
+        .sub_header {
+            display: grid;
+            grid-template-columns: repeat(8, auto);
+            text-align: center;
+            border: 1px solid black;
+            background-color: gray;
+        }
+        .sub_header div {
+            padding: 10px;
+        }
+        .adware {
+            display: flex;
+            flex-direction: column;
+            height: 50vh;
+        }
+        .number {
+            width: 30px;
+            aspect-ratio: 1/1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: aqua;
+            margin-right: 3px;
+        }
+        .adware_ideas {
+            background-color: rgb(202, 202, 202);
+            font-size: large;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        .ceosWords {
+            display: grid;
+            grid-template-columns: repeat(2, auto);
+        }
+        .square {
+            display: block;
+            width: 300px;
+            aspect-ratio: 1/1;
+            background-color: rgb(194, 190, 190);
+        }
+        .eschoblock {
+            display: grid;
+            grid-template-columns: repeat(3, auto);
+        }
+        .placeholder {
+            height: 10px;
+        }
+        .ourClients {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto;
+            justify-items: center;
+        }
+        footer {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 2fr;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>White Square</h1>
+        <div><input type="text" placeholder="search"><button>GO</button></div>
+    </div>
+
+    <div class="sub_header"><div style="background-color: aqua;">HOME</div><div>ABOUT US</div><div>SERVICES</div><div>PARTNERS</div><div>CUSTOMRS</div><div>PROJECTS</div><div>CAREERS</div><div>CONTACT</div></div>
+    <div class="adware">
+        <div style="background-color: gray; width: calc(100% - 20px); height: calc(90% - 20px); display: flex; padding: 10px;">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi quae ratione amet excepturi molestias autem alias nostrum nulla expedita! Molestias nam facere aut illum nisi expedita consequuntur optio ratione eligendi.
+        </div>
+        <div style="display: flex; justify-content: space-around; width: 100%;">
+            <div class="adware_ideas"><div class="number">1</div><div>logrem</div></div>
+            <div class="adware_ideas"><div class="number">2</div><div>logrem</div></div>
+            <div class="adware_ideas"><div class="number">3</div><div>logrem</div></div>
+            <div class="adware_ideas"><div class="number">4</div><div>logrem</div></div>
+            <div class="adware_ideas"><div class="number">5</div><div>logrem</div></div>
+        </div>
+    </div>
+    
+    <div class="ceosWords">
+        <div style="display: flex; flex-direction: column;">
+            <h1>ЧТо то там</h1>
+            <div style="display: flex;">
+                <div class="square"></div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa placeat impedit quia nulla distinctio, voluptatibus vero doloribus iusto quaerat, quas autem perspiciatis dignissimos laudantium illo expedita quasi aspernatur? Iure!</span>
+            </div>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+            <h1>там что то</h1>
+            <div style="display: flex;">
+                <div class="square"></div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa placeat impedit quia nulla distinctio, voluptatibus vero doloribus iusto quaerat, quas autem perspiciatis dignissimos laudantium illo expedita quasi aspernatur? Iure!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="eschoblock">
+        <div style="display: flex; flex-direction: column;">
+            <h2>Сервиз</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At, sapiente hic ea reprehenderit harum a voluptatem, cum autem soluta ipsum molestiae omnis. Hic beatae et commodi, consequatur non temporibus iusto!</p>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+            <h2>Команден</h2>
+            <div style="display: flex;">
+                <div class="square"></div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa placeat impedit quia nulla distinctio, voluptatibus vero doloribus iusto quaerat, quas autem perspiciatis dignissimos laudantium illo expedita quasi aspernatur? Iure!</span>
+                <div class="placeholder"></div>
+            </div>
+            <div style="display: flex;">
+                <div class="square"></div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa placeat impedit quia nulla distinctio, voluptatibus vero doloribus iusto quaerat, quas autem perspiciatis dignissimos laudantium illo expedita quasi aspernatur? Iure!</span>
+                <div class="placeholder"></div>
+            </div>
+            <div style="display: flex;">
+                <div class="square"></div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa placeat impedit quia nulla distinctio, voluptatibus vero doloribus iusto quaerat, quas autem perspiciatis dignissimos laudantium illo expedita quasi aspernatur? Iure!</span>
+                <div class="placeholder"></div>
+            </div>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+            <h2>Сервиз</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At, sapiente hic ea reprehenderit harum a voluptatem, cum autem soluta ipsum molestiae omnis. Hic beatae et commodi, consequatur non temporibus iusto!</p>
+        </div>
+    </div>
+    <h1 style="width: 100%; text-align: center;">Наши клиенты</h1>
+    <div class="ourClients">
+        <div style="height: 100px; aspect-ratio: 1/1; background-color: gray;"></div>
+        <div style="height: 100px; aspect-ratio: 1/1; background-color: gray;"></div>
+        <div style="height: 100px; aspect-ratio: 1/1; background-color: gray;"></div>
+        <div style="height: 100px; aspect-ratio: 1/1; background-color: gray;"></div>
+        <div style="height: 100px; aspect-ratio: 1/1; background-color: gray;"></div>
+    </div>
+    <footer>
+        <div style="grid-column-start: 1; grid-column-end: 2;">
+            <h5>Twitter</h5>
+            <hr>
+            <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus velit quam suscipit? Iure, cupiditate quia, repellendus sit libero, nesciunt dolores voluptatem aspernatur et eum deleniti recusandae. Ab maxime aut ducimus?</span>
+        </div>
+        
+        <div>
+            <h5>Sitemap</h5>
+            <hr>
+            <div style="display: grid; grid-template-columns: auto auto; grid-template-rows: auto auto auto;">
+                <div>HOME</div><div>ABOUT US</div><div>SERVICES</div><div>PARTNERS</div><div>CUSTOMRS</div><div>PROJECTS</div><div>CAREERS</div><div>CONTACT</div>
+            </div>
+        </div>
+
+        <div>
+            <h5>Social Networks</h5> 
+            <hr>
+            <div style="display: grid; grid-template-columns: auto auto; grid-template-rows: auto auto; gap: 3px; justify-content: space-around; align-items: center;">
+                <div class="square" style="width: 50px;"></div>
+                <div class="square" style="width: 50px;"></div>
+                <div class="square" style="width: 50px;"></div>
+                <div class="square" style="width: 50px;"></div>
+            </div>
+        </div>
+        <div style="display: flex; justify-content: end; align-items: end;">
+            <h1>White Square</h1>
+            <h5>2025</h5>
+        </div>
+    </footer>
+</body>
+</html>
